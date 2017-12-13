@@ -4,12 +4,12 @@ Assay for Transposase Accessible Chromatin (ATAC-seq) is an open chromatin profi
 
 ![ATAC-seq data pre-processing workflow, file types and integrated tools.](https://github.com/drzeeshanahmed/I-ATAC/blob/master/iatac3.jpg)
 
-**Publication:**
-[Ahmed Z, Ucar D. (2017) I-ATAC: interactive pipeline for the management and pre-processing of ATAC-seq samples. PeerJ 5:e4040](https://www.ncbi.nlm.nih.gov/pubmed/29181276)
-
 ![Graphical User Interface of Processing module of I-ATAC: Create and run data processing jobs.](https://github.com/drzeeshanahmed/I-ATAC/blob/master/iatac1.jpg)
 
 ![Graphical User Interface of Settings module of I-ATAC: Set parameters and user credentials.](https://github.com/drzeeshanahmed/I-ATAC/blob/master/iatac2.jpg)
+
+**Publication:**
+[Ahmed Z, Ucar D. (2017) I-ATAC: interactive pipeline for the management and pre-processing of ATAC-seq samples. PeerJ 5:e4040](https://www.ncbi.nlm.nih.gov/pubmed/29181276)
 
 **I-ATAC Team:**
 * Asst. Prof. Dr. Zeeshan Ahmed

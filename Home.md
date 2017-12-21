@@ -6,6 +6,10 @@ Assay for Transposase Accessible Chromatin (ATAC-seq) is an open chromatin profi
 
 ![Graphical User Interface of Processing module of I-ATAC: Create and run data processing jobs.](https://github.com/drzeeshanahmed/I-ATAC/blob/master/v1/iatac_process.png)
 
+![Data processing step 1](https://github.com/drzeeshanahmed/I-ATAC/blob/master/v1/iatac_process_s1.png)
+
+![Data processing step 2](https://github.com/drzeeshanahmed/I-ATAC/blob/master/v1/iatac_process_s2.png)
+
 ![Graphical User Interface of Settings module of I-ATAC: Set parameters and user credentials.](https://github.com/drzeeshanahmed/I-ATAC/blob/master/v1/iatac_settings.png)
 
 **Publication:**

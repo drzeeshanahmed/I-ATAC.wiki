@@ -21,9 +21,9 @@ Assay for Transposase Accessible Chromatin (ATAC-seq) is an open chromatin profi
 **Publication:**
 [Ahmed Z, Ucar D. (2017) I-ATAC: interactive pipeline for the management and pre-processing of ATAC-seq samples. PeerJ 5:e4040](https://www.ncbi.nlm.nih.gov/pubmed/29181276)
 
-**I-ATAC Team:**
-* Asst. Prof. Dr. Zeeshan Ahmed
-* Asst. Prof. Dr. Duygu Ucar (The Jackson Laboratory, USA)
+**Contact:**
+* Asst. Prof. Dr. Zeeshan Ahmed (zahmed@uchc.edu)
+
 
 **Project Page:**
 [I-ATAC](https://www.jax.org/research-and-faculty/tools/i-atac)
